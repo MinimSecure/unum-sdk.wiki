@@ -1,4 +1,4 @@
-[Wiki Home][2] - [Developer Guide][3]
+[Wiki Home][2] - [Getting Started][7] - [Developer Guide][3]
 
 Unum SDK is an open source project by [Minim][1]. Check out [our blog][6]!
 
@@ -11,3 +11,4 @@ Other projects:
 [4]: https://github.com/MinimSecure/minim-openwrt-feed
 [5]: https://github.com/MinimSecure/iwinfo-lite
 [6]: https://www.minim.co/blog
+[7]: https://github.com/MinimSecure/unum-sdk/wiki/Getting-Started
