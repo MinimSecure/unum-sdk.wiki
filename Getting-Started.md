@@ -8,7 +8,7 @@ There's a few different ways to get started:
   - OpenWrt
     - Gli.net B1300 (ipq40xx)
 - Build and install the Unum agent yourself
-- 
+- Run Unum in a Docker container for testing without flashing hardware
 
 ---
 
