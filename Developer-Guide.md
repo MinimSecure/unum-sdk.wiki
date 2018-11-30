@@ -11,10 +11,12 @@ The Unum SDK is made of different components:
 
 Additionally, some external components:
 
-- Minim OpenWrt feed for building Unum for OpenWrt targets
+- minim-openwrt-feed for building Unum for OpenWrt targets.
 - iwinfo-lite, a fork of the OpenWrt utility without uci or ubus.
 
 ---
+
+TODO:
 
 - How to compile, build process
 - Hacking on an installed agent setup
