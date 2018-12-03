@@ -2,7 +2,7 @@ In this guide we will provide instructions to get a Raspberry Pi working as an I
 
 ## Prerequisites
 * A Rasberry Pi 3 B+ running the latest version of [Rasbian Stretch](https://www.raspberrypi.org/downloads/raspbian/)
-* [A Minim Labs account](https://minim.co/labs) (If you already have a my.minim.co account, you will need to logout and create a new minim labs account with a different email from your my.minim.co account)
+* [A Minim Labs account](https://my.minim.co/labs) (If you already have a my.minim.co account, you will need to logout and create a new minim labs account with a different email from your my.minim.co account)
 
 ## Installing Unum-SDK on the Pi
 
