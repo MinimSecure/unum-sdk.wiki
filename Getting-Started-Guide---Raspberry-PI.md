@@ -1,8 +1,8 @@
-In this guide we will give instruction to get a Raspberry Pi working as an IOT hub with the Unum SDK and the Minim Labs developer portal. This will give you the ability to see when devices are talking to the internet, monitor them for security vulnerabilities, and in a future release even use schedules and time-limits to limit their activity on the internet.
+In this guide we will provide instructions to get a Raspberry Pi working as an IOT hub with the Unum SDK and the Minim Labs developer portal. This will give you the ability to see when devices are talking to the internet, monitor them for security vulnerabilities, and in a future release even use schedules and time-limits to limit their activity on the internet.
 
 ## Prerequisites
 * A Rasberry Pi 3 B+ running the latest version of [Rasbian Stretch](https://www.raspberrypi.org/downloads/raspbian/)
-* Register for a [Minim Labs account](https://minim.co/labs)
+* [A Minim Labs account](https://minim.co/labs) (If you already have a my.minim.co account, you will need to logout and create a new minim labs account with a different email from your my.minim.co account)
 
 ## Installing Unum-SDK on the Pi
 
@@ -25,7 +25,10 @@ Install the unum-sdk
 sudo dpkg -i unum-sdk.deb
 ```
 
-Configure unum-sdk, for the Raspberry Pi you should pick all of the default values except changing the SSID, Passphrase, and needing the mac address from the Minim Labs Developer Portal.
+Configure the unum-sdk for the Raspberry Pi. You can hit enter and choose the default value in the square brackets for most options, however, you must change: 
+* SSID
+* Passphrase - NOTE: this must be at least 8 characters
+* MAC ADDRESS - NOTE: You must use the mac address you got from the Minim Labs Developer Portal.
 ```bash
 minim-config
 ```
