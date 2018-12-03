@@ -17,7 +17,7 @@ sudo apt install -y bridge-utils dnsmasq dnsutils gawk hostapd libjansson4
 
 Download unum-sdk package from the github release
 ```bash
-curl https://github.com/MinimSecure/unum-sdk/releases/download/v2018.1.0/unum-sdk_2018.1.0_armhf.deb -o unum-sdk.deb
+curl -L https://github.com/MinimSecure/unum-sdk/releases/download/v2018.1.0/unum-sdk_2018.1.0_armhf.deb -o unum-sdk.deb
 ```
 
 Install the unum-sdk
