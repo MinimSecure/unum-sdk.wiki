@@ -3,7 +3,7 @@
 There's a few different ways to get started:
 
 - Download a pre-built distribution
-  - For [Raspbian Stretch](../Getting-Started-Guide-Raspberry-Pi.md) (armhf)
+  - For [Raspbian Stretch](../Getting-Started-Guide-for-Raspberry-PI) (armhf)
   - Debian, Ubuntu (amd64/x86_64)
   - OpenWrt
     - Gli.net B1300 (ipq40xx)
