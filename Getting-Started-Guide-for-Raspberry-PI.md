@@ -34,7 +34,9 @@ minim-config
 ```
 
 ## Troubleshooting
+
 We start a handful of services to make the Raspberry Pi to act as an access point. To view the status for them you can try some of the commands below.
+
 ```bash
 # The hostapd service is required to actually turn the Pi into an access point
 sudo service hostapd status
@@ -44,7 +46,14 @@ sudo service dnsmasq status
 
 # And finally to check the status of the unum-sdk service
 sudo service unum status
-
 ```
 
-[TODO - location of logs]
+### Log file locations
+
+The `unum-sdk` package overrides hostapd logging locations. By default,
+log files are located in `/var/opt/unum`.
+
+> Due to a bug, version 2018.1.0 places hostapd `/etc/opt/unum`.
+
+- `/var/opt/unum/unum.log` - General Unum logs
+- `/var/opt/unum/hostapd.log` - Hostapd logs **BUG: actually `/etc/opt/unum/hostapd.log`**
