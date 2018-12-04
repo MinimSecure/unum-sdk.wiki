@@ -4,8 +4,8 @@ This is the wiki for Minim's Unum SDK and the Unum agent, in general.
 
 ---
 
-- [Getting Started](Getting-Started.md)
-- [Developer Guide](Developer-Guide.md)
+- [Getting Started](../Getting-Started)
+- [Developer Guide](../Developer-Guide)
 
 ## Guides
 
