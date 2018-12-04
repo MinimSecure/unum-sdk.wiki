@@ -4,6 +4,9 @@ This is the wiki for Minim's Unum SDK and the Unum agent, in general.
 
 ---
 
+- [Getting Started](Getting-Started.md)
+- [Developer Guide](Developer-Guide.md)
+
 ## Guides
 
 - [Getting Started Guide with Unum on a Pi 3 B+ running Raspbian Stretch](Getting-Started-Guide-for-Raspberry-PI.md)
