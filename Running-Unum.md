@@ -1,0 +1,1 @@
+The Unum agent, or just Unum, is a portable command-line utility and long-running daemon with several modes of operation.
