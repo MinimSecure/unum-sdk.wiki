@@ -54,21 +54,49 @@ Print the framework platform (eg. linux_generic) with `--product-id` (or `-z`).
 unum --product-id
 ```
 
-Options
--------
+Option Reference
+----------------
 
 | Option | Shorthand | Description
 | ------ | --------- | -----------
-| `--cfg-file <PATHNAME>` | `-f <PATHNAME>` | Specify the path to the JSON configuration file
+| `--cfg-file <PATHNAME>` | `-f <PATHNAME>` | Specify the path to the JSON configuration file, see ["JSON Configuration"](#json-configuration)
 | `--skip-net-check` | `-n` | Skip connectivity check at agent startup
 | `--daemonize` | `-d` | Run the agent as a background daemon
 | `--unmonitored` | `-u` | Do not start agent monitoring thread
+| `--pid-prefix` | `-i` | Specify PID file prefix (default: `/var/run/unum-`)
+| `--set-url-pfx` | `-s` | Specify API URL prefix (default: `https://api.minim.co`)
+| `--mode` | `-m` | Specify running-mode (*only in Debug builds*), see [the "Debug Mode" section](#debug-mode).
+| `--no-provision` | `-p` | Do not provision or use a client certificate when sending data.
+| `--trusted-ca <PATHNAME>` | `-c <PATHNAME>` | Specify path to certificate authority bundle
+| `--lan-if <IFNAME>[,IFNAME2[,IFNAME3,...]]` | `-l <IFNAME>` | Specify the LAN interface name. Accepts multiple, separated by a comma
+| `--wan-if <IFNAME>` | `-w <IFNAME>` | Specify that WAN interface name.
+| `--rtr-t-period <5-120>` | | Router telemetry reporting frequency, in seconds (default: 30)
+| `--tpcap-period <15-120>` | | Device telemetry reporting frequency, in seconds (default: 30)
+| `--wscan-period <0|60-...>` | | Wireless network scan frequency, in seconds (default: 300). 0 to disable.
+| `--rad-t-period <15-120>` | | Radio and client telemetry reporting frequency, in seconds (default: 30)
+| `--ipt-period <0-...>` | | Frequency, in seconds, to report iptables rules and states (default: 300). 0 to disable.
+| `--sysinfo-period <0-...>` | | Frequency, in seconds, to report system information (default: 300). 0 to disable.
 
----
 
-TODO:
+### JSON Configuration
 
-* Finish option reference
+Most options can be specified in a JSON configuration rather than on the command-line. The JSON file
+should use the long option name as the key. For example:
+
+```json
+{
+  "lan-if": "eth0",
+  "wan-if": "eth1",
+  "wscan-period": 0
+}
+```
+
+Use the `--cfg-file` option to specify the path to the configuration file from the command line.
+
+```bash
+unum --cfg-file /etc/opt/unum/config.json
+```
+
 
 [1]: https://github.com/MinimSecure/unum-sdk/releases
-[2]: https://github.com/MinimSecure/unum-sdk/blob/master/README-linux_generic.md#building
+[2]: https://github.com/MinimSecure/unum-sdk/blob/master/README-linux_generic.md#building$
