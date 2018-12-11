@@ -1,6 +1,6 @@
 - [Wiki Home](https://github.com/MinimSecure/unum-sdk/wiki)
-- [Source Code](https://github.com/MinimSecure/unum-sdk)
-- [Download](https://github.com/MinimSecure/unum-sdk/releases)
+  - [Source Code](https://github.com/MinimSecure/unum-sdk)
+  - [Download](https://github.com/MinimSecure/unum-sdk/releases)
 - [Getting Started](https://github.com/MinimSecure/unum-sdk/wiki/Getting-Started)
   - [Raspberry Pi 3](https://github.com/MinimSecure/unum-sdk/wiki/Getting-Started-Guide-for-Raspberry-PI)
 - [Running Unum](https://github.com/MinimSecure/unum-sdk/wiki/Running-Unum)
