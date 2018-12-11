@@ -72,7 +72,7 @@ Option Reference
 | `--wan-if <IFNAME>` | `-w <IFNAME>` | Specify that WAN interface name.
 | `--rtr-t-period <5-120>` | | Router telemetry reporting frequency, in seconds (default: 30)
 | `--tpcap-period <15-120>` | | Device telemetry reporting frequency, in seconds (default: 30)
-| `--wscan-period <0|60-...>` | | Wireless network scan frequency, in seconds (default: 300). 0 to disable.
+| `--wscan-period <0-...>` | | Wireless network scan frequency, in seconds (default: 300). 0 to disable.
 | `--rad-t-period <15-120>` | | Radio and client telemetry reporting frequency, in seconds (default: 30)
 | `--ipt-period <0-...>` | | Frequency, in seconds, to report iptables rules and states (default: 300). 0 to disable.
 | `--sysinfo-period <0-...>` | | Frequency, in seconds, to report system information (default: 300). 0 to disable.
