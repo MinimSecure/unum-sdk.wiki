@@ -5,6 +5,7 @@ This is the wiki for Minim's Unum SDK and the Unum agent, in general.
 ---
 
 - [Getting Started](Getting-Started)
+- [Running the Unum agent](Running-Unum)
 - [Developer Guide](Developer-Guide)
 - [Sign up for a Developer account at Minim Labs](https://my.minim.co/labs)
 
