@@ -12,6 +12,8 @@ This is the wiki for Minim's Unum SDK and the Unum agent, in general.
 ## Guides
 
 - [Getting Started Guide with Unum on a Pi 3 B+ running Raspbian Stretch](Getting-Started-Guide-for-Raspberry-PI)
+- [Getting Started Guide for GL.iNet B1300] https://github.com/MinimSecure/unum-sdk/wiki/Getting-Started-Guide-for-GL.iNet-B1300
+
 
 ## Source code documentation
 
