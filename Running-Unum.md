@@ -99,4 +99,4 @@ unum --cfg-file /etc/opt/unum/config.json
 
 
 [1]: https://github.com/MinimSecure/unum-sdk/releases
-[2]: https://github.com/MinimSecure/unum-sdk/blob/master/README-linux_generic.md#building$
+[2]: https://github.com/MinimSecure/unum-sdk/blob/master/README-linux_generic.md#building
