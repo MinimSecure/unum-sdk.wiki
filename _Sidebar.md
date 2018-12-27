@@ -13,3 +13,4 @@
 - [README-linux_generic.md](https://github.com/MinimSecure/unum-sdk/blob/master/README-linux_generic.md)
 - [README-docker.md](https://github.com/MinimSecure/unum-sdk/blob/master/extras/docker/README-docker.md)
 - [README-linux_extras.md](https://github.com/MinimSecure/unum-sdk/blob/master/extras/linux_generic/README-linux_extras.md)
+- [README-dist.md](https://github.com/MinimSecure/unum-sdk/blob/master/dist/README-dist.md)
