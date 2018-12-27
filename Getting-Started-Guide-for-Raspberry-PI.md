@@ -1,7 +1,7 @@
 In this guide we will provide instructions to get a Raspberry Pi working as an IOT hub with the Unum SDK and the Minim Labs developer portal. This will give you the ability to see when devices are talking to the internet, monitor them for security vulnerabilities, and even use schedules and time-limits to limit their activity on the internet.
 
 ## Prerequisites
-* A Rasberry Pi 3 B+ running the latest version of [Rasbian Stretch](https://www.raspberrypi.org/downloads/raspbian/)
+* A Rasberry Pi 3 B+ running the latest version of [Raspbian Stretch](https://www.raspberrypi.org/downloads/raspbian/)
 * [A Minim Labs account](https://my.minim.co/labs) (If you already have a my.minim.co account, you will need to logout and create a new minim labs account with a different email from your my.minim.co account)
 
 ## Installing Unum-SDK on the Pi
