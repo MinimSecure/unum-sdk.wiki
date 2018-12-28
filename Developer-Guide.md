@@ -1,5 +1,11 @@
 > This page is incomplete.
 
+## Contributing
+
+For instructions on contributing to the Unum SDK, check the [Contributing Guidelines][5] document that is bundled with the source code.
+
+## Overview
+
 The Unum SDK is made of different components:
 
 - Build scripts written in Makefile and bash
@@ -22,9 +28,9 @@ TODO:
 
 - How to compile, build process
 - Hacking on an installed agent setup
-- Contributing guide
 
 [1]: https://github.com/MinimSecure/minim-openwrt-feed
 [2]: https://github.com/MinimSecure/iwinfo-lite
 [3]: https://github.com/MinimSecure/openwrt-builder
 [4]: https://github.com/MinimSecure/unum-sdk/blob/master/dist/README-dist.md
+[5]: https://github.com/MinimSecure/unum-sdk/blob/master/CONTRIBUTING.md
