@@ -6,6 +6,7 @@
   - [GL.iNet B1300](https://github.com/MinimSecure/unum-sdk/wiki/Getting-Started-Guide-for-GL.iNet-B1300)
 - [Running Unum](https://github.com/MinimSecure/unum-sdk/wiki/Running-Unum)
 - [Developer Guide](https://github.com/MinimSecure/unum-sdk/wiki/Developer-Guide)
+  - [Contributing](https://github.com/MinimSecure/unum-sdk/blob/master/CONTRIBUTING.md)
 
 ---
 
