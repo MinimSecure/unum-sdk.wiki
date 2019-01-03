@@ -26,3 +26,5 @@ To install the firmware on a stock GL-B1300, initiate and access the bootloader.
 2. Create a new "Minim Lab Network" and to register your GL-B1300, enter its MAC address into the "Mac Address" field and click submit.
 3. After submitting the form, you will be redirected back to your Device Provisioning dashboard. You will find your GL.iNet router on your Minim Labs dashbord.
 4. Within a few minutes your GL.iNet router will come online. You can check this status on the top right hand side on your GL.iNet LAN.
+
+Note* By default, on OpenWRT, your SSID (WiFi) may be disabled by default and will need enabled for WiFi use.
