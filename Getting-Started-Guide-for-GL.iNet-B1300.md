@@ -24,8 +24,8 @@ Note* By default, on OpenWRT, your SSID (WiFi) may be disabled by default and wi
 
 ## Register Your Device with Minim
 
-1. Once all the initial setup steps are completed, you will need to login to your Minim Lab protal and add a "Add new Unum-enabled router".
+1. Once all the initial setup steps are completed, you will need to login to your Minim Lab portal and add a "Add new Unum-enabled router".
 2. Create a new "Minim Lab Network" and to register your GL-B1300, enter its MAC address into the "Mac Address" field and click submit.
-3. After submitting the form, you will be redirected back to your Device Provisioning dashboard. You will find your GL.iNet router on your Minim Labs dashbord.
+3. After submitting the form, you will be redirected back to your Device Provisioning dashboard. You will find your GL.iNet router on your Minim Labs dashboard.
 4. Within a few minutes your GL.iNet router will come online. You can check this status on the top right hand side on your GL.iNet LAN.
 
