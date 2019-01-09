@@ -1,4 +1,5 @@
 - [Wiki Home](https://github.com/MinimSecure/unum-sdk/wiki)
+  - [FAQ](https://github.com/MinimSecure/unum-sdk/wiki/Frequently-Asked-Questions)
   - [Source Code](https://github.com/MinimSecure/unum-sdk)
   - [Download](https://github.com/MinimSecure/unum-sdk/releases)
 - [Getting Started](https://github.com/MinimSecure/unum-sdk/wiki/Getting-Started)
