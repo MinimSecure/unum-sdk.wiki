@@ -18,7 +18,7 @@ Yep. You can have up to 10 separate networks in your account, but otherwise ther
 
 ## How do I contact Minim?
 
-Open an Issue on the Unum SDK GitHub repository, or send an email directly to [labs@minim.co][3]. We look forward to hearing from you!
+[Open an Issue][8] on the Unum SDK GitHub repository, or send an email directly to [labs@minim.co][3]. We look forward to hearing from you!
 
 ## What platforms are supported?
 
@@ -30,15 +30,19 @@ For Debian (or Raspbian or Ubuntu), `.deb` packages for amd64 and armhf are avai
 
 ## What information does Unum transmit?
 
-Unum collects (and manages) router settings, firewall settings, wireless access point settings, connected devices, device connections. This information is securely sent to Minim servers using both client and server TLS certificates.
+Unum collects (and manages) router settings, firewall settings, wireless access point settings, connected devices, and device connections. This information is securely sent to Minim servers using both client and server TLS certificate authentication and encryption.
 
 ## How long does Minim keep data?
 
 Minim keeps per-device connection data for 2 weeks. Aggregate per-device data is kept for 13 months.
-
+* [Privacy Policy][6]
+* [Terms of Service][7]
 
 [1]: https://www.minim.co
 [2]: https://my.minim.co/labs
 [3]: mailto:labs@minim.co
 [4]: https://github.com/MinimSecure/unum-sdk/releases/latest
 [5]: https://github.com/MinimSecure/unum-sdk/wiki/Pre-built-OpenWrt-images
+[6]: https://www.minim.co/privacy
+[7]: https://www.minim.co/terms
+[8]: https://github.com/MinimSecure/unum-sdk/issues/new
