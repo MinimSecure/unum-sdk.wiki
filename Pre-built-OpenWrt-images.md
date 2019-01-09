@@ -1,10 +1,10 @@
 In addition to platform-specific `.ipk` packages, each release has pre-built OpenWrt images for some platforms.
 
-[Download from the Releases page][2]
+[Download now][2] from the Releases page.
 
 ## What's included
 
-The images are based on OpenWrt 18.06.1 and have the Unum agent preinstalled, along with the following packages:
+The images are based on OpenWrt 18.06.1 (kernel 4.9 or 4.14) and have the Unum agent preinstalled, along with the following packages:
 * busybox, firewall, fstools, ip6tables, iptables, iwinfo, uci
 * dnsmasq, dropbear, hostapd-common
 * luci, luci-ssl, luci-theme-bootstrap, luci-theme-material
