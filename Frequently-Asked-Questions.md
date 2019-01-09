@@ -10,7 +10,7 @@ Find out more on [the Minim website][1].
 
 ## What is Minim Labs?
 
-Minim Labs is our open source program, which is free for anyone to use. The only limitation is in the number of separate networks: 10 per account. Learn more and sign up on the [Minim Labs landing page][2]
+Minim Labs is our open source program, which is free for anyone to use. The only limitation is in the number of separate networks: 10 per account. Learn more and sign up on the [Minim Labs landing page][2].
 
 ## Is Minim Labs free?
 
