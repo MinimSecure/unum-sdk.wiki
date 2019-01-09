@@ -4,6 +4,7 @@
 - [Getting Started](https://github.com/MinimSecure/unum-sdk/wiki/Getting-Started)
   - [Raspberry Pi 3](https://github.com/MinimSecure/unum-sdk/wiki/Getting-Started-Guide-for-Raspberry-PI)
   - [GL.iNet B1300](https://github.com/MinimSecure/unum-sdk/wiki/Getting-Started-Guide-for-GL.iNet-B1300)
+  - [Pre-built OpenWrt images](https://github.com/unum-sdk/wiki/Pre-built-OpenWrt-images)
 - [Running Unum](https://github.com/MinimSecure/unum-sdk/wiki/Running-Unum)
 - [Developer Guide](https://github.com/MinimSecure/unum-sdk/wiki/Developer-Guide)
   - [Contributing](https://github.com/MinimSecure/unum-sdk/blob/master/CONTRIBUTING.md)
