@@ -22,10 +22,9 @@ Pre-built images are created for the following platforms:
 
 ## Other platforms
 
-Don't see your platform? Open an Issue on the Unum SDK repository with the platform you're interested in.
-
-
+Don't see your platform? [Open an Issue][3] on the Unum SDK repository with the platform you're interested in.
 
 
 [1]: https://github.com/MinimSecure/openwrt-builder
 [2]: https://github.com/MinimSecure/unum-sdk/releases/latest
+[3]: https://github.com/MinimSecure/unum-sdk/issues/new
