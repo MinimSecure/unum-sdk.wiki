@@ -16,10 +16,6 @@ Minim Labs is our open source program, which is free for anyone to use. The only
 
 Yep. You can have up to 10 separate networks in your account, but otherwise there are no limitations.
 
-## How do I contact Minim?
-
-[Open an Issue][8] on the Unum SDK GitHub repository, or send an email directly to [labs@minim.co][3]. We look forward to hearing from you!
-
 ## What platforms are supported?
 
 The Unum agent can be built for almost any Linux-based device.
@@ -28,15 +24,23 @@ For OpenWrt, several pre-built `.ipk` packages and full OpenWrt images are publi
 
 For Debian (or Raspbian or Ubuntu), `.deb` packages for amd64 and armhf are available for [every release][4]. Additionally, you can try Unum in a Docker container.
 
+## How does Minim work?
+
+The Unum agent runs on network gateways, access points, or hot spots. All traffic and connected devices are inspected for identification and indications of problems and threats in realtime. Telemetry is transmitted securely to Minim servers where it is processed and displayed on the Minim web dashboard or in the Minim mobile application.
+
 ## What information does Unum transmit?
 
-Unum collects (and manages) router settings, firewall settings, wireless access point settings, connected devices, and device connections. This information is securely sent to Minim servers using both client and server TLS certificate authentication and encryption.
+Unum collects (and manages) router settings, firewall settings, wireless access point settings, connected devices, and device connection information. This information is securely sent to Minim servers using both client and server TLS certificate authentication and encryption.
 
 ## How long does Minim keep data?
 
 Minim keeps per-device connection data for 2 weeks. Aggregate per-device data is kept for 13 months.
 * [Privacy Policy][6]
 * [Terms of Service][7]
+
+## How do I contact Minim?
+
+[Open an Issue][8] on the Unum SDK GitHub repository, or send an email directly to [labs@minim.co][3]. We look forward to hearing from you!
 
 [1]: https://www.minim.co
 [2]: https://my.minim.co/labs
