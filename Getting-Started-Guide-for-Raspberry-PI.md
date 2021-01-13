@@ -1,3 +1,5 @@
+### NOTE: Unum SDK on Raspberry Pi is no longer supported. The guide below may no longer produce a working setup.
+
 In this guide we will provide instructions to get a Raspberry Pi working as an IOT hub with the Unum SDK and the Minim Labs developer portal. This will give you the ability to see when devices are talking to the internet, monitor them for security vulnerabilities, and even use schedules and time-limits to limit their activity on the internet.
 
 ## Prerequisites
